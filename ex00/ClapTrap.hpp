@@ -14,6 +14,7 @@ private:
 
 public:
     // Orthodox Canonical Form
+    ClapTrap();
     ClapTrap(std::string name);
     ClapTrap(const ClapTrap &other);
     ClapTrap &operator=(const ClapTrap &other);
