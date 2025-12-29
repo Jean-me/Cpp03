@@ -96,3 +96,4 @@ void ClapTrap::beRepaired(unsigned int amount)
     std::cout << "ClapTrap " << _name << " repairs itself for " << amount
               << " points! (" << _hitPoints << " HP now)" << std::endl;
 }
+
